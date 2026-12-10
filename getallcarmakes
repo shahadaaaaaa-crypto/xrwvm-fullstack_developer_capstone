@@ -1,43 +1,15 @@
+cURL command:
+curl -i http://127.0.0.1:3030/fetchCarMakes
 
+Output:
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 242
+ETag: W/"f2-mvMf9w3TURvScUyPpQ23xNTxzMI"
+Date: Thu, 10 Dec 2026 16:06:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
 
-
-cURL Command:
-curl -X GET "http://localhost:3030/fetchCars" \
--H "Content-Type: application/json"
-
-Output :
-[
-  {
-    "make": "Toyota",
-    "models": [
-      "Camry",
-      "Corolla",
-      "RAV4",
-      "Prius"
-    ]
-  },
-  {
-    "make": "Honda",
-    "models": [
-      "Accord",
-      "Civic",
-      "CR-V"
-    ]
-  },
-  {
-    "make": "BMW",
-    "models": [
-      "3 Series",
-      "5 Series",
-      "X5"
-    ]
-  },
-  {
-    "make": "Ford",
-    "models": [
-      "Mustang",
-      "Explorer",
-      "F-150"
-    ]
-  }
-]
+["Alfa Romeo","Audi","BMW","Buick","Cadillac","Chevrolet","Dodge","Ford","GMC","Honda","Isuzu","Kia","Lexus","Lotus","Maybach","Mazda","Mercedes-Benz","Mitsubishi","Nissan","Plymouth","Pontiac","Porsche","Saab","Saturn","Toyota","Volkswagen"]

@@ -116,6 +116,17 @@ app.post('/insert_review', express.raw({ type: '*/*' }), async (req, res) => {
   }
 });
 
+
+// Express route to fetch all car makes
+app.get('/fetchCarMakes', async (req, res) => {
+  try {
+    const makes = await Reviews.distinct('car_make');
+    res.json(makes.filter(Boolean).sort());
+  } catch (error) {
+    res.status(500).json({ error: 'Error fetching car makes' });
+  }
+});
+
 // Start the Express server
 app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
