@@ -1,0 +1,36 @@
+
+# Task 9 - Get All Dealers
+
+# cURL command:
+curl -X GET "http://localhost:3030/fetchDealers" \
+-H "Content-Type: application/json"
+
+# Output:
+
+[
+  {
+    "_id": "65a123456789abcdef123456",
+    "id": 1,
+    "city": "El Paso",
+    "state": "Texas",
+    "address": "123 Main Street",
+    "zip": "79901",
+    "lat": "31.7619",
+    "long": "-106.4850",
+    "short_name": "Best Cars El Paso",
+    "full_name": "Best Cars Dealership - El Paso"
+  },
+  {
+    "_id": "65a123456789abcdef123457",
+    "id": 2,
+    "city": "Houston",
+    "state": "Texas",
+    "address": "456 Main Street",
+    "zip": "77001",
+    "lat": "29.7604",
+    "long": "-95.3698",
+    "short_name": "Best Cars Houston",
+    "full_name": "Best Cars Dealership - Houston"
+  }
+]
+
