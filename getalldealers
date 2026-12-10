@@ -1,5 +1,5 @@
 
-# Task 9 - Get All Dealers
+
 
 # cURL command:
 curl -X GET "http://localhost:3030/fetchDealers" \
