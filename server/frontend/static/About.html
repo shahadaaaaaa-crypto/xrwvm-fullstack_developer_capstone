@@ -1,84 +1,121 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Best Cars Dealership</title>
+    <title>About Us | Best Cars Dealership</title>
 
-    <link rel="stylesheet" href="/static/style.css">
     <link rel="stylesheet" href="/static/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="/">Best Cars Dealership</a>
-            <a class="nav-link text-white" href="/">Home</a>
-            <a class="nav-link text-white" href="/about">About</a>
-            <a class="nav-link text-white" href="/contact">Contact</a>
-        </div>
-    </nav>
 
-    <main class="container my-5">
-        <div class="text-center mb-5">
-            <h1>About Us</h1>
-            <p class="lead">
-                Welcome to Best Cars Dealership. We are committed to providing
-                excellent vehicles and outstanding customer service.
-            </p>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/static/Home.html">Best Cars Dealership</a>
+        <div class="navbar-nav">
+            <a class="nav-link" href="/static/Home.html">Home</a>
+            <a class="nav-link active" aria-current="page" href="/static/About.html">About Us</a>
+            <a class="nav-link" href="/static/Contact.html">Contact Us</a>
         </div>
+    </div>
+</nav>
 
+<main class="container py-5">
+
+    <section class="text-center mb-5">
+        <h1>About Us</h1>
+        <p class="lead">
+            At Best Cars Dealership, we are committed to making every car-buying
+            experience simple, transparent, and enjoyable. Our team helps customers
+            find quality vehicles and provides friendly support throughout the process.
+        </p>
+    </section>
+
+    <section>
         <h2 class="text-center mb-4">Meet Our Team</h2>
 
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="card h-100">
-                    <img src="/static/images/team1.jpg"
-                         class="card-img-top"
-                         alt="Team Member 1">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
+                        class="card-img-top"
+                        alt="Portrait of James Wilson"
+                        style="height:280px; object-fit:cover;">
                     <div class="card-body">
-                        <h5 class="card-title">Team Member 1</h5>
+                        <h3 class="h5 card-title">James Wilson</h3>
+                        <h4 class="h6 text-primary">General Manager</h4>
                         <p class="card-text">
-                            Dedicated to helping customers find the right vehicle.
+                            James leads dealership operations and works to ensure
+                            every customer receives excellent service.
+                        </p>
+                        <p class="card-text">
+                            <strong>Email:</strong>
+                            <a href="mailto:james.wilson@bestcarsdealership.com">
+                                james.wilson@bestcarsdealership.com
+                            </a>
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-4 mb-4">
-                <div class="card h-100">
-                    <img src="/static/images/team2.jpg"
-                         class="card-img-top"
-                         alt="Team Member 2">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600"
+                        class="card-img-top"
+                        alt="Portrait of Sarah Johnson"
+                        style="height:280px; object-fit:cover;">
                     <div class="card-body">
-                        <h5 class="card-title">Team Member 2</h5>
+                        <h3 class="h5 card-title">Sarah Johnson</h3>
+                        <h4 class="h6 text-primary">Sales Consultant</h4>
                         <p class="card-text">
-                            Focused on providing excellent customer support.
+                            Sarah helps customers compare vehicles and choose
+                            options that suit their needs and budget.
+                        </p>
+                        <p class="card-text">
+                            <strong>Email:</strong>
+                            <a href="mailto:sarah.johnson@bestcarsdealership.com">
+                                sarah.johnson@bestcarsdealership.com
+                            </a>
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-4 mb-4">
-                <div class="card h-100">
-                    <img src="/static/images/team3.jpg"
-                         class="card-img-top"
-                         alt="Team Member 3">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img
+                        src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600"
+                        class="card-img-top"
+                        alt="Portrait of Michael Brown"
+                        style="height:280px; object-fit:cover;">
                     <div class="card-body">
-                        <h5 class="card-title">Team Member 3</h5>
+                        <h3 class="h5 card-title">Michael Brown</h3>
+                        <h4 class="h6 text-primary">Customer Support Specialist</h4>
                         <p class="card-text">
-                            Passionate about cars and customer satisfaction.
+                            Michael assists customers with questions, appointments,
+                            and after-sales support.
+                        </p>
+                        <p class="card-text">
+                            <strong>Email:</strong>
+                            <a href="mailto:michael.brown@bestcarsdealership.com">
+                                michael.brown@bestcarsdealership.com
+                            </a>
                         </p>
                     </div>
                 </div>
             </div>
+
         </div>
-    </main>
+    </section>
+</main>
 
-    <footer class="text-center py-3">
-        <p>© 2026 Best Cars Dealership</p>
-    </footer>
+<footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2026 Best Cars Dealership. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
-
