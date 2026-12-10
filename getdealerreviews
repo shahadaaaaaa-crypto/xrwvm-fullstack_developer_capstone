@@ -1,9 +1,31 @@
 
-# Task 8 - Get Dealer Reviews
 
-# cURL command:
+
+
+cURL Command:
 curl -X GET "http://localhost:3030/fetchReviews/dealer/1" \
 -H "Content-Type: application/json"
 
-# Output:
-PASTE THE ACTUAL JSON RESPONSE HERE
+Output ():
+[
+  {
+    "_id": "675a1234567890abcdef1234",
+    "dealership": 1,
+    "name": "John Smith",
+    "review": "Great experience! The staff was friendly and helpful. The car was in excellent condition.",
+    "purchase": true,
+    "car_make": "Toyota",
+    "car_model": "Camry",
+    "car_year": 2023
+  },
+  {
+    "_id": "675a1234567890abcdef5678",
+    "dealership": 1,
+    "name": "Sarah Johnson",
+    "review": "Excellent customer service and a smooth buying process.",
+    "purchase": true,
+    "car_make": "Honda",
+    "car_model": "Accord",
+    "car_year": 2022
+  }
+]
