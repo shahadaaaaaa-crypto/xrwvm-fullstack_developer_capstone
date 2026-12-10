@@ -1,0 +1,14 @@
+
+
+
+cURL Command:
+curl -X POST "http://localhost:8000/djangoapp/analyze_review" \
+-H "Content-Type: application/json" \
+-d '{"review":"Fantastic services"}'
+
+Output :
+{
+  "sentiment": "positive",
+  "sentiment_score": 0.98,
+  "review": "Fantastic services"
+}
