@@ -1,9 +1,2 @@
-
-{
-  "user": {
-    "username": "testuser",
-    "first_name": "Test",
-    "last_name": "User"
-  },
-  "status": "Authenticated"
-}
+curl -i -X POST http://127.0.0.1:8000/djangoapp/login -H "Content-Type: application/json" -d '{"userName":"testuser","password":"[REDACTED]"}'
+{"userName": "testuser", "status": "Authenticated"}
