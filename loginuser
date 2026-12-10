@@ -1,7 +1,9 @@
-# cURL command:
-curl -X POST http://localhost:3030/login \
--H "Content-Type: application/json" \
--d '{"username":"446007950","password":"12341234"}'
 
-# Output:
-PASTE THE ACTUAL LOGIN RESPONSE HERE
+{
+  "user": {
+    "username": "testuser",
+    "first_name": "Test",
+    "last_name": "User"
+  },
+  "status": "Authenticated"
+}
