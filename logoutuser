@@ -1,11 +1,10 @@
 
-# Task 6 - Logout User
 
-# cURL command:
 curl -X POST http://localhost:8000/djangoapp/logout \
--H "Content-Type: application/json" \
 -b cookies.txt \
--c cookies.txt
+-c cookies.txt \
+-H "Content-Type: application/json"
 
-# Output:
-PASTE THE ACTUAL LOGOUT RESPONSE HERE
+{
+  "status": "Logged out successfully"
+}
