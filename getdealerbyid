@@ -1,18 +1,15 @@
-
-
-
 cURL Command:
-curl -X GET "http://localhost:3030/fetchDealer/1" \
--H "Content-Type: application/json"
+curl -i http://127.0.0.1:3030/fetchDealer/1
 
-Output :
-{
-  "_id": "675a1234567890abcdef1234",
-  "id": 1,
-  "city": "Houston",
-  "state": "Texas",
-  "address": "123 Main Street",
-  "zip": "77001",
-  "short_name": "Houston Downtown",
-  "full_name": "Best Cars Dealership - Houston"
-}
+Output:
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 217
+ETag: W/"d9-dfNKcXoeXukvCiqLIZFsxRtEzAI"
+Date: Thu, 10 Dec 2026 15:20:19 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"_id":"6b1ac304414075d089c8369b","id":1,"city":"El Paso","state":"Texas","address":"3 Nova Court","zip":"88563","lat":"31.6948","long":"-106.3","short_name":"Holdlamis","full_name":"Holdlamis Car Dealership","__v":0}

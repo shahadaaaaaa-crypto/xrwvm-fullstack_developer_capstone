@@ -1,30 +1,15 @@
-
-
-
 cURL Command:
-curl -X GET "http://localhost:3030/fetchDealers?state=Kansas" \
--H "Content-Type: application/json"
+curl -i http://127.0.0.1:3030/fetchDealers/Texas
 
-Output :
-[
-  {
-    "_id": "675a1234567890abcdef1234",
-    "id": 1,
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "123 Main Street",
-    "zip": "67202",
-    "short_name": "Wichita",
-    "full_name": "Best Cars Dealership - Wichita"
-  },
-  {
-    "_id": "675a1234567890abcdef5678",
-    "id": 2,
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "456 Main Street",
-    "zip": "66603",
-    "short_name": "Topeka",
-    "full_name": "Best Cars Dealership - Topeka"
-  }
-]
+Output:
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 1778
+ETag: W/"6f2-qBlxxn7p3g/cIN68LHn1c46ZblI"
+Date: Thu, 10 Dec 2026 15:33:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"_id":"6b1ac587487f54f7c0206b38","id":1,"city":"El Paso","state":"Texas","address":"3 Nova Court","zip":"88563","lat":"31.6948","long":"-106.3","short_name":"Holdlamis","full_name":"Holdlamis Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b3b","id":4,"city":"Dallas","state":"Texas","address":"85800 Hazelcrest Circle","zip":"75241","lat":"32.6722","long":"-96.7774","short_name":"Solarbreeze","full_name":"Solarbreeze Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b40","id":9,"city":"Dallas","state":"Texas","address":"253 Hanson Junction","zip":"75216","lat":"32.7086","long":"-96.7955","short_name":"Job","full_name":"Job Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b46","id":15,"city":"San Antonio","state":"Texas","address":"5057 Pankratz Hill","zip":"78225","lat":"29.3875","long":"-98.5245","short_name":"Tempsoft","full_name":"Tempsoft Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b47","id":16,"city":"El Paso","state":"Texas","address":"0 Rieder Trail","zip":"79994","lat":"31.6948","long":"-106.3","short_name":"Treeflex","full_name":"Treeflex Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b52","id":27,"city":"San Antonio","state":"Texas","address":"95321 Superior Hill","zip":"78245","lat":"29.4189","long":"-98.6895","short_name":"Namfix","full_name":"Namfix Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b55","id":30,"city":"Houston","state":"Texas","address":"5423 Spaight Road","zip":"77218","lat":"29.834","long":"-95.4342","short_name":"Opela","full_name":"Opela Car Dealership","__v":0},{"_id":"6b1ac587487f54f7c0206b5d","id":38,"city":"Dallas","state":"Texas","address":"821 New Castle Trail","zip":"75226","lat":"32.7887","long":"-96.7676","short_name":"Zamit","full_name":"Zamit Car Dealership","__v":0}]
